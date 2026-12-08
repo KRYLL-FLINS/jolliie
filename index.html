@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quảng cáo Jollibee (mẫu không chính thức)</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --do:#d7141a; --do-dam:#9e0b10; --vang:#ffc527; --kem:#fff6e3; --nau:#3b1608;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--kem);color:var(--nau);line-height:1.6;overflow-x:hidden}
+  h1,h2,h3,.brand,.btn{font-family:'Baloo 2','Be Vietnam Pro',sans-serif;line-height:1.25}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  nav{position:sticky;top:0;z-index:10;background:var(--do);color:#fff;box-shadow:0 4px 14px #0002}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px;gap:12px}
+  .brand{font-size:1.6rem;font-weight:800}
+  nav a{color:#fff;text-decoration:none;font-weight:600;margin-left:18px;font-size:.95rem}
+  nav a:hover{color:var(--vang)}
+
+  header{background:radial-gradient(circle at 75% 50%,#ef3b2d,var(--do) 45%,var(--do-dam));color:#fff;padding:56px 0 90px;position:relative}
+  header::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-40px;height:80px;background:var(--kem);border-radius:50% 50% 0 0}
+  .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+  h1{font-size:clamp(2.6rem,7vw,4.8rem);font-weight:800}
+  h1 span{color:var(--vang);display:block}
+  header p{font-size:1.1rem;margin:14px 0 26px;max-width:460px}
+  .btn{display:inline-block;border:0;cursor:pointer;padding:12px 28px;border-radius:50px;font-size:1.15rem;font-weight:800;text-decoration:none;background:var(--vang);color:var(--do-dam);box-shadow:0 6px 0 #b77f00;transition:transform .12s,box-shadow .12s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #b77f00}
+  .btn:active{transform:translateY(5px);box-shadow:0 1px 0 #b77f00}
+
+  .art{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:1}
+  .tia{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(#ffc52755 0 10deg,transparent 10deg 20deg);animation:xoay 40s linear infinite}
+  .dia{position:absolute;left:8%;right:8%;bottom:14%;height:30%;background:#fff;border-radius:50%;box-shadow:0 14px 0 #e8ddc8,0 30px 30px #0005}
+  .ga{position:absolute;width:55%;aspect-ratio:1;animation:nhun 3s ease-in-out infinite}
+  .ga1{left:10%;top:28%;--r:-12deg}
+  .ga2{right:8%;top:26%;--r:18deg;animation-delay:.5s}
+  .ga3{left:24%;top:11%;--r:0deg;animation-delay:1s}
+  @keyframes xoay{to{transform:rotate(360deg)}}
+  @keyframes nhun{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-12px) rotate(var(--r))}}
+
+  .chay{background:var(--vang);color:var(--do-dam);overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;font-family:'Baloo 2',sans-serif;font-size:1.2rem;transform:rotate(-1.2deg) scale(1.03);margin-top:60px}
+  .chay div{display:inline-block;animation:truot 22s linear infinite}
+  @keyframes truot{to{transform:translateX(-50%)}}
+
+  section{padding:70px 0 10px}
+  h2{text-align:center;font-size:clamp(2rem,5vw,2.8rem);color:var(--do);margin-bottom:8px}
+  .phu{text-align:center;margin-bottom:34px}
+  .luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+  .the{background:#fff;border-radius:24px;padding:22px;text-align:center;box-shadow:0 8px 24px #9e0b1018;border:3px solid transparent;transition:.2s}
+  .the:hover{transform:translateY(-8px);border-color:var(--vang)}
+  .the svg{width:140px;height:140px}
+  .the h3{font-size:1.45rem;color:var(--do)}
+  .nhan{display:inline-block;background:var(--do);color:#fff;border-radius:20px;padding:2px 12px;font-size:.75rem;font-weight:600;margin-bottom:6px}
+
+  .quay{background:var(--do);color:#fff;border-radius:32px;text-align:center;padding:40px 20px}
+  .quay h2{color:var(--vang)}
+  .o{background:#fff;color:var(--do);border-radius:24px;max-width:300px;margin:22px auto;padding:16px}
+  .o svg{width:130px;height:130px}
+  .o strong{display:block;font-family:'Baloo 2',sans-serif;font-size:1.4rem}
+
+  .dip .the{background:var(--vang)}
+  .dip .the h3{color:var(--do-dam)}
+
+  .keu-goi{text-align:center;padding-bottom:70px}
+
+  footer{background:var(--nau);color:#f7e7d4;text-align:center;padding:30px 20px;font-size:.85rem}
+
+  @media (max-width:760px){
+    .hero{grid-template-columns:1fr;text-align:center}
+    header p{margin-left:auto;margin-right:auto}
+    nav a{margin-left:12px;font-size:.85rem}
+    nav .an{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- Hình vẽ món ăn (dùng lại nhiều lần) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ga" viewBox="0 0 120 120">
+    <path d="M48 74 L24 97" stroke="#fff3dc" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="17" cy="95" r="9" fill="#fff3dc"/><circle cx="26" cy="104" r="9" fill="#fff3dc"/>
+    <g fill="#e48d17">
+      <path d="M40 80C30 70 34 55 45 45C52 38 55 22 72 15C92 8 112 28 105 50C99 68 84 68 75 75C65 86 50 90 40 80Z"/>
+      <circle cx="45" cy="48" r="9"/><circle cx="56" cy="32" r="9"/><circle cx="72" cy="19" r="10"/><circle cx="90" cy="19" r="10"/>
+      <circle cx="101" cy="32" r="10"/><circle cx="103" cy="48" r="9"/><circle cx="92" cy="61" r="9"/><circle cx="77" cy="70" r="9"/>
+      <circle cx="61" cy="80" r="9"/><circle cx="46" cy="79" r="9"/><circle cx="39" cy="66" r="8"/>
+    </g>
+    <g fill="#f9bb3f"><circle cx="72" cy="30" r="7"/><circle cx="89" cy="36" r="5"/><circle cx="60" cy="48" r="6"/><circle cx="78" cy="52" r="4"/><circle cx="53" cy="66" r="4"/></g>
+    <g fill="#b9640c"><circle cx="82" cy="24" r="3"/><circle cx="94" cy="50" r="3"/><circle cx="69" cy="63" r="3"/><circle cx="48" cy="56" r="2.5"/></g>
+  </symbol>
+
+  <symbol id="miy" viewBox="0 0 120 120">
+    <ellipse cx="60" cy="82" rx="54" ry="24" fill="#e9e2d3"/><ellipse cx="60" cy="78" rx="50" ry="21" fill="#fff" stroke="#e9e2d3" stroke-width="2"/>
+    <g fill="none" stroke="#f5b82e" stroke-width="5" stroke-linecap="round">
+      <path d="M22 76C30 40 60 40 66 68S98 80 96 66"/><path d="M28 80C40 30 90 36 92 74"/>
+      <path d="M34 82C26 54 56 34 76 54S74 92 54 80"/><path d="M42 84C56 50 96 56 86 80"/><path d="M24 74C44 90 76 90 100 74"/>
+    </g>
+    <path d="M40 58C42 42 76 38 82 55C86 66 74 63 70 68C64 76 58 63 50 68C42 70 38 66 40 58Z" fill="#c5271c"/>
+    <g fill="#7c2d12"><circle cx="52" cy="54" r="4"/><circle cx="68" cy="58" r="4"/><circle cx="61" cy="48" r="3"/></g>
+    <g stroke="#ffe27a" stroke-width="2.5" stroke-linecap="round"><path d="M48 48l8 4"/><path d="M66 44l7 6"/><path d="M56 62l8-3"/><path d="M73 55l5-5"/></g>
+  </symbol>
+
+  <symbol id="burger" viewBox="0 0 120 120">
+    <path d="M18 54C18 14 102 14 102 54Z" fill="#e79a35"/>
+    <g fill="#fff3d0"><ellipse cx="44" cy="34" rx="4" ry="2"/><ellipse cx="62" cy="28" rx="4" ry="2"/><ellipse cx="78" cy="38" rx="4" ry="2"/><ellipse cx="55" cy="44" rx="4" ry="2"/></g>
+    <path d="M14 58q8-8 16 0t16 0t16 0t16 0t16 0t12 0v8H14Z" fill="#62ae3a"/>
+    <rect x="17" y="66" width="86" height="15" rx="7" fill="#d9741c"/>
+    <path d="M20 66h80l-14 14-8-10Z" fill="#ffd23f"/>
+    <path d="M18 84h84c0 22-84 22-84 0Z" fill="#e79a35"/>
+  </symbol>
+
+  <symbol id="khoai" viewBox="0 0 120 120">
+    <g fill="#ffcb3d" stroke="#dc9a0b" stroke-width="2">
+      <rect x="34" y="22" width="10" height="55" rx="3" transform="rotate(-14 39 50)"/><rect x="46" y="12" width="10" height="62" rx="3" transform="rotate(-5 51 43)"/>
+      <rect x="58" y="18" width="10" height="60" rx="3" transform="rotate(4 63 48)"/><rect x="70" y="14" width="10" height="62" rx="3" transform="rotate(10 75 45)"/>
+      <rect x="80" y="28" width="10" height="50" rx="3" transform="rotate(18 85 53)"/><rect x="52" y="28" width="10" height="50" rx="3"/>
+    </g>
+    <path d="M28 55Q60 76 92 55L84 108H36Z" fill="#d7141a"/>
+  </symbol>
+
+  <symbol id="banh" viewBox="0 0 120 120">
+    <g transform="rotate(-18 60 60)">
+      <rect x="14" y="36" width="92" height="48" rx="20" fill="#d98a22"/>
+      <rect x="20" y="41" width="80" height="38" rx="16" fill="#f2b148"/>
+      <g stroke="#c9711a" stroke-width="5" stroke-linecap="round"><path d="M40 50l-8 20"/><path d="M62 50l-8 20"/><path d="M84 50l-8 20"/></g>
+    </g>
+  </symbol>
+
+  <symbol id="kem" viewBox="0 0 120 120">
+    <path d="M32 62h56l-9 46H41Z" fill="#d7141a"/>
+    <g fill="#fffaf0" stroke="#eadfca" stroke-width="2">
+      <ellipse cx="60" cy="58" rx="32" ry="13"/><ellipse cx="60" cy="45" rx="25" ry="12"/><ellipse cx="60" cy="33" rx="17" ry="10"/>
+      <path d="M50 28Q58 22 64 9Q74 22 70 29Z"/>
+    </g>
+    <path d="M38 46q12-10 24-6t22 4q-2 12-8 6t-8 5t-10-4t-8 6t-12-11Z" fill="#6b3416"/>
+  </symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">Jollibee</div>
+    <div>
+      <a href="#mon">Món ngon</a>
+      <a href="#hom-nay">Ăn gì?</a>
+      <a href="#dip" class="an">Dịp vui</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>Giòn rụm một miếng <span>Vui cả một ngày!</span></h1>
+      <p>Gà giòn nóng hổi, mì Ý đậm sốt, thêm ly nước mát lạnh. Rủ cả nhà ghé Jollibee thôi!</p>
+      <a class="btn" href="#mon">Xem món ngon</a>
+    </div>
+    <div class="art" role="img" aria-label="Đĩa gà rán giòn">
+      <div class="tia"></div>
+      <div class="dia"></div>
+      <svg class="ga ga3"><use href="#ga"/></svg>
+      <svg class="ga ga1"><use href="#ga"/></svg>
+      <svg class="ga ga2"><use href="#ga"/></svg>
+    </div>
+  </div>
+</header>
+
+<div class="chay" aria-hidden="true">
+  <div>GÀ GIÒN VUI VẺ ★ MÌ Ý SỐT BÒ BẰM ★ GÀ SỐT CAY ★ KHOAI TÂY CHIÊN ★ KEM MÁT LẠNH ★&nbsp;</div><div>GÀ GIÒN VUI VẺ ★ MÌ Ý SỐT BÒ BẰM ★ GÀ SỐT CAY ★ KHOAI TÂY CHIÊN ★ KEM MÁT LẠNH ★&nbsp;</div>
+</div>
+
+<section id="mon">
+  <div class="wrap">
+    <h2>Món ngon phải thử</h2>
+    <p class="phu">Chọn món bạn mê, hoặc gọi hết cũng được!</p>
+    <div class="luoi">
+      <article class="the"><svg><use href="#ga"/></svg><br><span class="nhan">Ngôi sao</span><h3>Gà Giòn Vui Vẻ</h3><p>Vỏ vàng giòn rụm, thịt bên trong mềm và mọng nước.</p></article>
+      <article class="the"><svg><use href="#miy"/></svg><br><span class="nhan">Trẻ em mê</span><h3>Mì Ý Sốt Bò Bằm</h3><p>Sợi mì dai mềm, sốt ngọt đậm đà phủ phô mai.</p></article>
+      <article class="the"><svg><use href="#burger"/></svg><br><span class="nhan">Tiện lợi</span><h3>Burger</h3><p>Bánh mềm kẹp nhân đầy đặn, cầm tay ăn liền.</p></article>
+      <article class="the"><svg><use href="#khoai"/></svg><br><span class="nhan">Ăn kèm</span><h3>Khoai Tây Chiên</h3><p>Vàng ươm, nóng giòn, chấm tương là hết ý.</p></article>
+      <article class="the"><svg><use href="#banh"/></svg><br><span class="nhan">Tráng miệng</span><h3>Bánh Xoài Đào</h3><p>Vỏ bánh giòn tan, nhân trái cây chua ngọt.</p></article>
+      <article class="the"><svg><use href="#kem"/></svg><br><span class="nhan">Mát lạnh</span><h3>Kem Sundae</h3><p>Kem mịn rưới sốt, kết thúc bữa ăn thật ngọt ngào.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="hom-nay">
+  <div class="wrap">
+    <div class="quay">
+      <h2>Hôm nay ăn gì?</h2>
+      <p>Phân vân quá? Để may mắn chọn giúp bạn.</p>
+      <div class="o" aria-live="polite">
+        <svg><use id="hinh" href="#ga"/></svg>
+        <strong id="ten">Bấm nút bên dưới</strong>
+      </div>
+      <button class="btn" id="nut">Chọn món cho tôi</button>
+    </div>
+  </div>
+</section>
+
+<section id="dip" class="dip">
+  <div class="wrap">
+    <h2>Dịp nào cũng vui</h2>
+    <p class="phu">Đồ ăn ngon hơn khi có người ăn cùng.</p>
+    <div class="luoi">
+      <article class="the"><h3>Bữa cơm gia đình</h3><p>Cuối tuần đổi gió, bố mẹ thảnh thơi, con cười tít mắt.</p></article>
+      <article class="the"><h3>Hội bạn thân</h3><p>Chia nhau phần gà, kể đủ chuyện trên trời dưới đất.</p></article>
+      <article class="the"><h3>Sinh nhật đáng nhớ</h3><p>Tiệc rộn ràng, món ngon đầy bàn, ảnh đẹp đầy máy.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="keu-goi">
+  <div class="wrap">
+    <h2>Đói bụng chưa?</h2>
+    <p class="phu">Xem thực đơn, giá và cửa hàng gần bạn trên trang chính thức.</p>
+    <a class="btn" href="https://jollibee.com.vn" target="_blank" rel="noopener">Đến jollibee.com.vn</a>
+  </div>
+</section>
+
+<footer>
+  Đây là mẫu quảng cáo không chính thức, không thuộc và không được Jollibee xác nhận.<br>
+  Tên thương hiệu thuộc chủ sở hữu. Hình món ăn chỉ mang tính minh họa.
+</footer>
+
+<script>
+  const mon = [
+    ['ga','Gà Giòn Vui Vẻ'], ['miy','Mì Ý Sốt Bò Bằm'], ['burger','Burger'],
+    ['khoai','Khoai Tây Chiên'], ['banh','Bánh Xoài Đào'], ['kem','Kem Sundae']
+  ];
+  const nut = document.getElementById('nut');
+  const hinh = document.getElementById('hinh');
+  const ten = document.getElementById('ten');
+
+  nut.addEventListener('click', () => {
+    nut.disabled = true;
+    let dem = 0;
+    const tong = 15 + Math.floor(Math.random() * mon.length);
+    const quay = setInterval(() => {
+      const [id, tenMon] = mon[dem % mon.length];
+      hinh.setAttribute('href', '#' + id);
+      ten.textContent = tenMon;
+      if (++dem >= tong) {
+        clearInterval(quay);
+        ten.textContent = tenMon + '!';
+        nut.disabled = false;
+        nut.textContent = 'Chọn lại';
+      }
+    }, 100);
+  });
+</script>
+</body>
+</html>
